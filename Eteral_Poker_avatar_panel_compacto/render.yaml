@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: eteral-poker
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
