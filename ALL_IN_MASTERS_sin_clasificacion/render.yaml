@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: all-in-masters
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
